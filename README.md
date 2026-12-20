@@ -108,11 +108,9 @@ uvicorn main:app --host 0.0.0.0 --port 8000
 
 Para utilizar un dispositivo físico, será necesario configurar la firma de desarrollo y establecer la comunicación con el servidor mediante la red local.
 
-## Seguridad y privacidad
+## Seguridad
 
 La aplicación incorpora mecanismos de autenticación, almacenamiento seguro de contraseñas, gestión de sesiones y control de acceso a los recursos según los permisos de cada usuario.
-
-Por motivos de privacidad, el repositorio no incluye las bases de datos locales, los archivos privados de los usuarios ni las configuraciones personales del entorno de desarrollo.
 
 ## Pruebas y validación
 
